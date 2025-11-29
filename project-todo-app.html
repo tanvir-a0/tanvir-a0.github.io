@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Application - Tanvir's Robotics Lab</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="project-page">
+    <div class="background">
+      <div class="gradient-layer gradient-one"></div>
+      <div class="gradient-layer gradient-two"></div>
+    </div>
+
+    <nav class="navbar">
+      <div class="logo">Tanvir</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#certifications">Certification</a></li>
+        <li><a href="index.html#contact">Contacts</a></li>
+      </ul>
+      <div class="theme-toggle">
+        <input type="checkbox" id="theme-switch" class="theme-checkbox">
+        <label for="theme-switch" class="theme-label">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+          <div class="theme-ball"></div>
+        </label>
+      </div>
+    </nav>
+
+    <main class="project-detail">
+      <section class="project-hero" id="top">
+        <div class="project-frame hero-grid">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Personal Project</span>
+            <h1>To-Do Application</h1>
+            <p class="hero-lede">My first project, an attempt to recreate the popular To-Do application "Tick Tick".</p>
+            <p class="hero-subtitle">Even though I failed to achieve my goal, it was a great learning experience.</p>
+            <div class="hero-meta">
+              <div class="meta-card">
+                <span class="meta-label">Role</span>
+                <span class="meta-value">App Developer</span>
+              </div>
+              <div class="meta-card">
+                <span class="meta-label">Toolchain</span>
+                <span class="meta-value">Dart, Flutter</span>
+              </div>
+            </div>
+            <div class="hero-cta">
+              <a href="#gallery" class="project-btn outline">View Gallery</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="model-shell">
+              <img src="assets/images/projects/to_do/to_do_list_ui.png" alt="To-Do App UI" class="project-hero-image">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-story" id="about-me">
+        <div class="project-frame story-grid">
+          <article class="story-card">
+            <h2>About The Project</h2>
+            <p>Here I wanted to make my own To-Do application which mimics the popular todo application called Tick Tick. It was expensive, so I tried to copy it. Even though I failed to achieve my goal, but It was probably my first project. That is why I am mentioning it here.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="project-gallery" id="gallery">
+        <div class="project-frame">
+          <div class="gallery-header">
+            <h2>Gallery</h2>
+            <p>A collection of screenshots from the application.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-card gallery-card-tall">
+              <img src="assets/images/projects/to_do/to_do_list_ui.png" alt="To-Do List UI">
+              <figcaption>To-Do List UI</figcaption>
+            </figure>
+            <figure class="gallery-card gallery-card-tall">
+              <img src="assets/images/projects/to_do/to_do_adding_new_task.png" alt="Adding a new task">
+              <figcaption>Adding a new task</figcaption>
+            </figure>
+            <figure class="gallery-card gallery-card-tall">
+              <img src="assets/images/projects/to_do/to_do_completed_tasks.png" alt="Completed tasks">
+              <figcaption>Completed tasks</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a href="index.html#projects" class="back-button">← Back to Portfolio</a>
+
+    <footer class="footer">
+      <p>&copy; 2025 Tanvir's Robotics Lab. Powered by GitHub Pages.</p>
+      <p class="last-updated">Last Updated: <span id="last-updated-date">Loading...</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
